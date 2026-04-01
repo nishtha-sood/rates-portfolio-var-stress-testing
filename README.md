@@ -20,6 +20,17 @@ Developed a Python-based Market Risk model to quantify **Value at Risk (VaR)**, 
 - Under **+100bps parallel rate shock**: VaR worsened to -1.24%
 - Under **2022-style rate hike shock**: VaR increased to -1.65%
 
+## Visualizations
+
+### Return Distribution with VaR
+![Return Distribution](return_distribution.png)
+
+### Cumulative Portfolio P&L
+![Cumulative P&L](cumulative_pnl.png)
+
+### Stress Scenario Comparison
+![Stress Scenarios](stress_scenarios.png)
+
 ### Key Insight
 The portfolio shows asymmetric downside risk, primarily driven by long-duration exposure (TLT). Losses amplify non-linearly under rising rate environments, highlighting **duration sensitivity** as the main risk driver.
 
