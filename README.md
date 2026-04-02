@@ -1,7 +1,5 @@
 # Rates Portfolio VaR & Stress Testing Model
 
-**Project for JPMorgan Chase – North America Rates Market Risk Associate Role**
-
 Developed a Python-based Market Risk model to quantify **Value at Risk (VaR)**, **Expected Shortfall**, and **stress scenario analysis** for a fixed-income / Rates portfolio consisting of U.S. Treasury ETFs (TLT, IEF, SHY). This simulates a simplified Rates trading book.
 
 ### Key Features
@@ -33,12 +31,6 @@ Developed a Python-based Market Risk model to quantify **Value at Risk (VaR)**, 
 
 ### Key Insight
 The portfolio shows asymmetric downside risk, primarily driven by long-duration exposure (TLT). Losses amplify non-linearly under rising rate environments, highlighting **duration sensitivity** as the main risk driver.
-
-### Why This Project?
-Directly addresses core responsibilities in the JPMorgan North America Rates Market Risk job description:
-- Building enhanced **risk monitoring frameworks**
-- Performing **scenario analysis** and proactively identifying threats/weaknesses in the risk profile
-- Understanding factors driving **Profit & Loss**, **risk sensitivity**, and **portfolio analysis**
 
 Demonstrates ability to rapidly apply quantitative analytics skills to real Market Risk concepts (VaR, stress testing, P&L explanation).
 
